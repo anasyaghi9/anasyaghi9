@@ -1,0 +1,103 @@
+{
+  "name": "Anas Atallah Yaghi",
+  "github": "anasyaghi9",
+  "tagline": "Backend Developer · Python & Django · Building reliable backend systems",
+  "card": [
+    [
+      "Subject",
+      "Anas Atallah Yaghi (@anasyaghi9)"
+    ],
+    [
+      "Role",
+      "Backend Developer"
+    ],
+    [
+      "Based",
+      "Gaza, Palestine"
+    ],
+    [
+      "Education",
+      "Computer Science · Al-Azhar University"
+    ],
+    [
+      "Core.Lang",
+      "Python · Arabic · English"
+    ],
+    [
+      "Core.Backend",
+      "Django · Django REST Framework · FastAPI"
+    ],
+    [
+      "Core.Database",
+      "PostgreSQL · MySql"
+    ],
+    [
+      "Core.Infra",
+      "Docker · Nginx · Linux · Celery · GCP"
+    ],
+    [
+      "Status",
+      "Building backend systems, exploring Cloud Engineering"
+    ]
+  ],
+  "links": {
+    "Website": "https://portfolio-v3.anasyaghi99.workers.dev/",
+    "LinkedIn": "https://linkedin.com/in/anas-yaghi-a431aa287",
+    "GitHub": "https://github.com/anasyaghi9"
+  },
+  "about": [
+    "I'm Anas Atallah Yaghi, a Backend Developer focused on building reliable and scalable backend systems using Python and Django.",
+    "Experienced in developing RESTful APIs and backend applications.",
+    "Worked on multiple projects involving authentication, database design, background tasks, and API documentation.",
+    "Interested in Cloud Engineering, system architecture, and improving backend performance.",
+    "Computer Science graduate from Al-Azhar University."
+  ],
+  "stack": {
+    "Languages": [
+      "Python",
+      "SQL"
+    ],
+    "Backend": [
+      "Django",
+      "Django REST Framework",
+      "FastAPI"
+    ],
+    "Database": [
+      "PostgreSQL",
+      "MySql"
+    ],
+    "Infra": [
+      "Docker",
+      "Nginx",
+      "Linux",
+      "Celery",
+      "GCP"
+    ],
+    "Tools": [
+      "Git",
+      "GitHub",
+      "Postman",
+      "Swagger / OpenAPI"
+    ]
+  },
+  "spoken": [
+    "Arabic — Native",
+    "English — Professional"
+  ],
+  "projects": [
+    {
+      "name": "Ticketing System",
+      "url": "https://github.com/anasyaghi9/ticketing",
+      "desc": "A backend system for managing ticket reservations, with API authentication and booking logic.",
+      "stack": "Django · DRF · PostgreSQL · Redis · Celery · Docker"
+    },
+    {
+      "name": "Django Celery Rides",
+      "url": "https://github.com/anasyaghi9/django-celery-rides",
+      "desc": "A Django project demonstrating asynchronous background tasks and scheduled jobs using Celery.",
+      "stack": "Django · Celery · Redis"
+    }
+  ],
+  "footer": "Building reliable backend systems.",
+  "show_streak": false
+}
