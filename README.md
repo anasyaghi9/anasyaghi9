@@ -39,8 +39,12 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Ticketing System](https://github.com/anasyaghi9/ticketing) | A backend system for managing ticket reservations, with API authentication and booking logic. | Django · DRF · PostgreSQL · Redis · Celery · Docker |
-| [Django Celery Rides](https://github.com/anasyaghi9/django-celery-rides) | A Django project demonstrating asynchronous background tasks and scheduled jobs using Celery. | Django · Celery · Redis |
+| [Ticketing System](https://github.com/anasyaghi9/ticketing) | Event ticketing backend: seat booking with concurrency control, payments, background jobs, caching, CI and load tests. | Django · DRF · PostgreSQL · Redis · Celery · Docker · Nginx |
+| [Mini Social Network](https://github.com/anasyaghi9/mini-social-network) | Twitter-style social platform with profiles, follows and short posts. | Django · PostgreSQL · Redis · Docker Compose |
+| [MealsRater API](https://github.com/anasyaghi9/MealsRater-APIs) | REST API to browse and rate meals (1-5 stars) with live average ratings. | Django · DRF |
+| [Auth API (BGroth)](https://github.com/anasyaghi9/BGroth) | Authentication API with JWT login, registration and password reset. | Django · DRF · JWT · PostgreSQL |
+| [Django Celery Rides](https://github.com/anasyaghi9/django-celery-rides) | Asynchronous background tasks and scheduled email jobs with Celery Beat. | Django · Celery · Redis |
+| [Portfolio](https://github.com/anasyaghi9/portfolio_v3) | My portfolio site with a Django Admin CMS, light/dark theme, Arabic and English. | React · Vite · Django · Cloudflare Workers |
 
 ---
 

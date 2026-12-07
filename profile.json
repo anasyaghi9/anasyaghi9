@@ -88,14 +88,38 @@
     {
       "name": "Ticketing System",
       "url": "https://github.com/anasyaghi9/ticketing",
-      "desc": "A backend system for managing ticket reservations, with API authentication and booking logic.",
-      "stack": "Django · DRF · PostgreSQL · Redis · Celery · Docker"
+      "desc": "Event ticketing backend: seat booking with concurrency control, payments, background jobs, caching, CI and load tests.",
+      "stack": "Django · DRF · PostgreSQL · Redis · Celery · Docker · Nginx"
+    },
+    {
+      "name": "Mini Social Network",
+      "url": "https://github.com/anasyaghi9/mini-social-network",
+      "desc": "Twitter-style social platform with profiles, follows and short posts.",
+      "stack": "Django · PostgreSQL · Redis · Docker Compose"
+    },
+    {
+      "name": "MealsRater API",
+      "url": "https://github.com/anasyaghi9/MealsRater-APIs",
+      "desc": "REST API to browse and rate meals (1-5 stars) with live average ratings.",
+      "stack": "Django · DRF"
+    },
+    {
+      "name": "Auth API (BGroth)",
+      "url": "https://github.com/anasyaghi9/BGroth",
+      "desc": "Authentication API with JWT login, registration and password reset.",
+      "stack": "Django · DRF · JWT · PostgreSQL"
     },
     {
       "name": "Django Celery Rides",
       "url": "https://github.com/anasyaghi9/django-celery-rides",
-      "desc": "A Django project demonstrating asynchronous background tasks and scheduled jobs using Celery.",
+      "desc": "Asynchronous background tasks and scheduled email jobs with Celery Beat.",
       "stack": "Django · Celery · Redis"
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/anasyaghi9/portfolio_v3",
+      "desc": "My portfolio site with a Django Admin CMS, light/dark theme, Arabic and English.",
+      "stack": "React · Vite · Django · Cloudflare Workers"
     }
   ],
   "footer": "Building reliable backend systems.",
